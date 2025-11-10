@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Interactive Product Filter</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+  <h1> Product Filter </h1>
+
+  <div class="filter-panel">
+    <input type="text" id="searchInput" placeholder="Search products...">
+
+    <div class="categories">
+      <label><input type="checkbox" class="category-checkbox" value="Electronics" checked> Electronics</label>
+      <label><input type="checkbox" class="category-checkbox" value="Books" checked> Books</label>
+      <label><input type="checkbox" class="category-checkbox" value="Clothing" checked> Clothing</label>
+    </div>
+
+    <button id="sortBtn">Sort by Price ↑</button>
+
+    <label for="priceRange">Max Price: <span id="priceValue"></span></label>
+    <input type="range" id="priceRange" min="0" max="500" value="500">
+  </div>
+
+  <p id="resultCount"></p>
+
+  <div id="productGrid" class="grid-container"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

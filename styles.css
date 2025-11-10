@@ -1,0 +1,92 @@
+/* Font & colors */
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #fff0f5;
+    color: #4b0000;
+    padding: 20px;
+  }
+  
+  h1 {
+    font-family: 'Pacifico', cursive;
+    text-align: center;
+    color: #800000;
+  }
+  
+  .filter-panel {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 20px;
+    align-items: center;
+  }
+  
+  .filter-panel input[type="text"] {
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #800000;
+  }
+  
+  .categories label {
+    margin-right: 10px;
+    font-weight: 500;
+  }
+  
+  button {
+    background-color: #800000;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 6px 10px;
+    cursor: pointer;
+    transition: background 0.3s;
+  }
+  
+  button:hover {
+    background-color: #a00000;
+  }
+  
+  .grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 15px;
+  }
+  
+  .product-card {
+    border: 2px solid #800000;
+    border-radius: 8px;
+    padding: 10px;
+    background-color: #fff5f5;
+    text-align: center;
+    opacity: 0;
+    transform: translateY(10px);
+    transition: all 0.3s ease;
+  }
+  
+  .product-card.show {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  
+  .product-name {
+    font-weight: bold;
+    color: #4b0000;
+    margin-bottom: 5px;
+  }
+  
+  .product-category {
+    font-size: 0.9em;
+    color: #800000;
+    margin-bottom: 5px;
+  }
+  
+  .product-price {
+    font-weight: 500;
+    color: #b00000;
+  }
+  
+  #resultCount {
+    font-weight: 500;
+    margin-bottom: 10px;
+    color: #800000;
+  }
+  
